@@ -1,15 +1,15 @@
 ## Max Hengl
 
-Solo founder. I design, build, and ship software end to end. One person, roughly the output of a small team.
+I build AI tools I use every day, and I'm co-founder of [Scalia Studio](https://scaliastudio.dev).
 
-**Currently building [Lalo](https://lalolearning.com)** A language app built on one bet: the 1,000 most frequent words cover ~85% of everyday speech, so that's where you should start. FSRS spaced repetition, 12 languages, works offline, guest-first. Live and in users' hands.
+**[mbrain](https://github.com/maxhengl/mbrain-showcase)** - my own AI memory, built on the open-source [gbrain](https://github.com/garrytan/gbrain). I've used it every day since August 2026. It's built to say "I don't know" instead of making stuff up, and the write-up shows how I tested that. It covers 16 trap questions with zero made-up answers, where it still refuses too often, and a bug where five convincing explanations changed nothing before I found the real one.
 
-**How I work.** Fast, and AI-native. I run Claude Code as my engineering team, which takes me from idea to deployed feature in hours instead of weeks. The leverage isn't the code it writes — it's how many good decisions I get to make per day.
+**[Lalo](https://github.com/maxhengl/lalolearning)** - a language app that starts with the 1,000 most frequent words, because they cover most of everyday speech. It uses FSRS spaced repetition, works offline and has 12 languages. The learning engine is public with 192 tests.
 
-**Reach for:** Next.js · TypeScript · Supabase · Tailwind · Vercel
+**LiveLikeXY** - how much you need to earn in another city to live the same way, compared on take-home pay. It has real tax rules for 49 countries, tested against the governments' own calculators where they exist.
 
-[lalolearning.com](https://lalolearning.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/max-hengl-590a72246/)
+I design the system and make the calls. Claude Code writes most of the code, and nothing it tells me counts until I've checked it.
 
----
+Tools I reach for: TypeScript · Next.js · PostgreSQL + pgvector · Supabase · MCP · Claude Code
 
-<sub>The engine behind Lalo is public: [**lalolearning**](https://github.com/maxhengl/lalolearning) — FSRS scheduling, placement, and progression, with tests.</sub>
+[LinkedIn](https://www.linkedin.com/in/max-hengl-590a72246/) · [scaliastudio.dev](https://scaliastudio.dev)
